@@ -1,0 +1,7 @@
+project/
+├── main.go              # 主程序
+├── go.mod               # 自动生成
+└── templates/           # 网页模板
+    ├── index.html       # 首页
+    ├── about.html       # 关于我
+    └── projects.html    # 我的项目
